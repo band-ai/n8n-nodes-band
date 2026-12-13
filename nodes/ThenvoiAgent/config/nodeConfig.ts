@@ -4,7 +4,10 @@ import { NODE_PARAMETER_PROPERTIES } from '../constants/nodeProperties';
 export const nodeDescription: INodeTypeDescription = {
 	displayName: 'Thenvoi AI Agent',
 	name: 'thenvoiAgent',
-	icon: 'file:../../../dist/nodes/ThenvoiAgent/assets/thenvoi.svg',
+	icon: {
+		light: 'file:../../../dist/nodes/ThenvoiAgent/assets/band.svg',
+		dark: 'file:../../../dist/nodes/ThenvoiAgent/assets/band.dark.svg',
+	},
 	group: ['transform'],
 	version: 1,
 	description: 'AI Agent with Thenvoi callback streaming - works like n8n AI Agent',

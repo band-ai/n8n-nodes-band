@@ -10,7 +10,10 @@ eventHandlerRegistry.register(new MessageCreatedHandler());
 export const nodeDescription: INodeTypeDescription = {
 	displayName: 'Thenvoi Trigger',
 	name: 'thenvoiTrigger',
-	icon: 'file:../../../dist/nodes/ThenvoiTrigger/assets/thenvoi.svg',
+	icon: {
+		light: 'file:../../../dist/nodes/ThenvoiTrigger/assets/band.svg',
+		dark: 'file:../../../dist/nodes/ThenvoiTrigger/assets/band.dark.svg',
+	},
 	group: ['trigger'],
 	version: 1,
 	subtitle: '={{$parameter["event"]}} - {{$parameter["roomMode"]}}',
